@@ -1,0 +1,3 @@
+Mark React is a tag that ignores all given cascading style sheet code( css) code.
+It is specifically for highlighting text with a contrasting color to avoid css being required and has round edges, for a modern look.
+This feature is imperfect but will mature over time.
