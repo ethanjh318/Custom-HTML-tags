@@ -1,4 +1,3 @@
-<script>
 class MarkReact extends HTMLElement {
   connectedCallback() {
     this.attachShadow({ mode: "open" });
@@ -38,4 +37,3 @@ function invert(color) {
 }
 
 customElements.define("mark-react", MarkReact);
-</script>

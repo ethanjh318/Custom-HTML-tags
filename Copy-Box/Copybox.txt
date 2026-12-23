@@ -1,0 +1,5 @@
+Copy Box is a tag for a button with text to copy.
+The button has a label you can change with a label attribute, has a royal blue outline when on hover and shows the text that will be copied.
+This button needs to be clicked for text to be copied and when copied the label is replaced with green text saying "Copied!"
+
+This feature is also a work in progress, feedback specifically for this tag would be helpful.

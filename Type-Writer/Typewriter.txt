@@ -1,0 +1,5 @@
+Type Writer tag is a tag that has text with the typewriter effect.
+It can be changed with the speed attribute for the speed the animation happens, or with the cursor attribute with either true or fals.
+The lower the speed number the faster te animation.
+
+This feature is complete, any suggestions may still be taken.
